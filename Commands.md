@@ -6,12 +6,11 @@ The following command behaviour is currently natively supported:
 - `8ball [question]` - This will generate a random answer to the question being asked.
 - `about/version` - This will return an embed with the latest technical information on the bot.
 - `ban @[user(s)] ([reason])` - This will ban `[user(s)]` from the current server for 7 days with `([reason])` as reason.
-- `clear/purge/remove/delete [number]` - This will delete as many messages of the past in the current channel with a minimum of *1* and a maximum of up to *99* messages at a time.
-- `clear/purge/remove/delete @[user]` - This will delete all messages sent by `[user]` out of the last *99* messages sent in the current channel.
-- `invite` - This will generate an invite link for the current channel which can be used for 24 hours.
+- `clear/purge/remove/delete [number] or @[user]` - This will delete as many messages of the past in the current channel with a minimum of *1* and a maximum of up to *99* messages at a time. In case that a `user` is specified, it will delete all messages sent by `[user]` out of the last *99* messages sent in the current channel.
+- `invite/link` - This will generate an invite link for the current channel which can be used for 24 hours.
 - `kick @[user(s)] ([reason])` - This will kick `[user(s)]` from the current server with `([reason])` as reason.
-- `nickname @[user] [name]` - This will change the nickname of `[user]` to `[name]`.
-- `slowmode [number]` - This will enable slowmode and set it to allow messages to be sent every `number` of seconds - setting it to `0` will turn slowmode off.
+- `nickname/nick/name @[user] [name]` - This will change the nickname of `[user]` to `[name]`.
+- `slowmode/slow [number]` - This will enable slowmode and set it to allow messages to be sent every `number` of seconds - setting it to `0` will turn slowmode off.
 
 The `8ball` command requires responses to be set that are randomly chosen from when someone asks a question. These should be added to the `responses` Array within the `8ball` Object, each separated by a comma. Example configuration Object:
 ```JSON
