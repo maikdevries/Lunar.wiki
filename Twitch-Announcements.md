@@ -5,7 +5,7 @@ The following configuration options must be changed in order to make use of this
 - `client-ID` [Default is *empty*] - Twitch client ID that is needed to make use of the Twitch API. Follow [Step 1: Setup](https://dev.twitch.tv/docs/api#step-1-setup) of the Twitch API documentation to get one.
 - `client-secret` [Default is *empty*] - Twitch client secret that is needed to generate OAuth tokens and make use of the Twitch API. It can be found on the same page as the `client-ID`.
 - `username` [Default is *empty*] - The username of the Twitch channel.
-- `announcementChannelID` [Default is *empty*] - The Discord channel to send the livestream announcements in.
+- `announcementChannelID` [Default is *empty*] - An array of Discord channels to send the livestream announcements in - can be either one or multiple channels.
 
 Optional configuration options that can be set:
 - `announcementMessage` [Default is *empty*] - Message that will be attached to the embed.

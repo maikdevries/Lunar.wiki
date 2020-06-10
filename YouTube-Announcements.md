@@ -8,7 +8,7 @@ If this feature is enabled, an announcement is send out every time the YouTube c
 
 Please set the following settings to make use of this:
 - `enabled` [Default is *false*] - Enables/disables this feature.
-- `announcementChannelID` [Default is *empty*] - The Discord channel to send the video release announcements in.
+- `announcementChannelID` [Default is *empty*] - An array of Discord channels to send the video release announcements in.
 
 Optional settings you can change:
 - `announcementMessage` [Default is *empty*] - Message that will be sent along with the embed.
@@ -18,7 +18,7 @@ If this feature is enabled, every time the channel starts a livestream, an annou
 
 The following settings are mandatory to make use of this feature:
 - `enabled` [Default is *false*] - Enables/disables this feature.
-- `announcementChannelID` [Default is *empty*] - The Discord channel to send the livestream announcements in.
+- `announcementChannelID` [Default is *empty*] - An array of Discord channels to send the livestream announcements in.
 
 Optional settings you can change:
 - `announcementMessage` [Default is *empty*] - Message that will be sent along with the embed.
