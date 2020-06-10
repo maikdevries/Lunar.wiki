@@ -2,7 +2,7 @@ This feature hoists certain people that are streaming by adding a role when they
 
 The following configuration options must be set to make use of this feature:
 - `enabled` [Default is *false*] - This enables/disables the entire feature.
-- `streamerRole` [Default is *empty*] - This is the ID of the required role that is needed in order to be hoisted.
 - `streamStatusRole` [Default is *empty*] - This is the ID of the 'Currently Livestreaming' role - the role to give to members that are streaming.
 
-For now, in case that no role is required in order to be hoisted, specify the ID of the `everyone` role as `streamerRole`.
+The following configuration options are optional:
+- `streamerRole` [Default is *empty*] - This is the ID of the required role that is needed in order to be hoisted.
