@@ -2,6 +2,8 @@ The default way to trigger a command is as follows: `![command] [argument]`, whe
 
 Each individual command can be enabled or disabled based on needs. All commands are disabled by default, which can be changed in `config.js` under `commands`. If a disabled command is triggered, the user will be notified. Commands can also be restricted to a specific range of channels, this is disabled by default. Change this behaviour by adding the channel's `channelID` in which commands can be used to the Array of channels and specifying whether the restriction applies to said command - multiple channels can be defined.
 
+Editing a message also supports commands and thus if a message is edited and the right syntax is used, the command will be run as usual. This prevents the member from having to retype the entire message if a small mistake was made.
+
 The following command behaviour is currently natively supported:
 - `8ball [question]` - This will generate a random answer to the question being asked.
 - `about/version` - This will return an embed with the latest technical information on the bot.
